@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Get Image Source</title>
+</head>
+<body>
+
+  <!-- Image element -->
+  <img id="myImage" src="https://example.com/image.jpg" alt="Sample Image">
+
+  <script>
+    // Select the <img> element by its ID
+    const image = document.getElementById("myImage");
+
+    // Get the src attribute using getAttribute()
+    const imageSrc = image.getAttribute("src");
+
+    // Log the source to the console
+    console.log("Image source:", imageSrc);
+  </script>
+
+</body>
+</html>

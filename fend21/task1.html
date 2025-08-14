@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Heading</title>
+  <style>
+    /* Style for the span inside the heading */
+    .highlight {
+      color: crimson;
+      font-weight: bold;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Original heading -->
+  <h1 id="main-heading">Welcome to My Page</h1>
+
+  <script>
+    // Select the <h1> element by its ID
+    const heading = document.getElementById("main-heading");
+
+    // Update its innerHTML to include a styled <span>
+    heading.innerHTML = `Welcome to <span class="highlight">My Page</span>`;
+  </script>
+
+</body>
+</html>

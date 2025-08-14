@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Replace List Items</title>
+</head>
+<body>
+
+  <!-- Original unordered list -->
+  <ul id="myList">
+    <li>Apple</li>
+    <li>Banana</li>
+    <li>Cherry</li>
+  </ul>
+
+  <script>
+    // Select the <ul> element by its ID
+    const list = document.getElementById("myList");
+
+    // Replace all list items using innerHTML
+    list.innerHTML = `
+      <li>Mango</li>
+      <li>Orange</li>
+      <li>Pineapple</li>
+    `;
+  </script>
+
+</body>
+</html>

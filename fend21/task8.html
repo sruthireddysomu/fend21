@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Tooltip to Heading</title>
+</head>
+<body>
+
+  <!-- Heading without a title initially -->
+  <h2 id="section-heading">Hover over this heading</h2>
+
+  <script>
+    // Select the heading by its ID
+    const heading = document.getElementById("section-heading");
+
+    // Add a title attribute to show a tooltip
+    heading.setAttribute("title", "This is a helpful tooltip!");
+  </script>
+
+</body>
+</html>

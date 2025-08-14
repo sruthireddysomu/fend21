@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Change Link Destination</title>
+</head>
+<body>
+
+  <!-- Original link -->
+  <a id="myLink" href="https://example.com">Visit Example</a>
+
+  <script>
+    // Select the <a> tag by its ID
+    const link = document.getElementById("myLink");
+
+    // Update its href attribute
+    link.setAttribute("href", "https://www.google.com");
+
+    // Optional: Update the link text too
+    link.innerText = "Go to Google";
+  </script>
+
+</body>
+</html>

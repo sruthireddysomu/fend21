@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Paragraph Update</title>
+</head>
+<body>
+
+  <!-- Paragraph to be updated -->
+  <p id="message">This is the original paragraph text.</p>
+
+  <!-- Button to trigger the update -->
+  <button id="updateBtn">Change Text</button>
+
+  <script>
+    // Select the paragraph and button elements
+    const paragraph = document.getElementById("message");
+    const button = document.getElementById("updateBtn");
+
+    // Add a click event listener to the button
+    button.addEventListener("click", function() {
+      // Update the paragraph's text using innerText
+      paragraph.innerText = "This is the updated text!";
+    });
+  </script>
+
+</body>
+</html>
